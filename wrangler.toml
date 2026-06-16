@@ -1,0 +1,14 @@
+name = "livedata-edge"
+main = "src/worker.js"
+compatibility_date = "2026-06-16"
+
+[vars]
+API_BASE = "https://barberpilot-api-production.up.railway.app"
+# PAGES_ORIGIN is set by the operator after creating the Pages project.
+# Placeholder — operator replaces with the real .pages.dev URL:
+PAGES_ORIGIN = "https://livedata-control.pages.dev"
+
+# Route is added by the operator AFTER deploy (specific, not wildcard yet):
+# [[routes]]
+# pattern = "mae-studio.livedata.cl/*"
+# zone_name = "livedata.cl"
