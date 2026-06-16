@@ -6,7 +6,6 @@ compatibility_date = "2026-06-16"
 API_BASE = "https://barberpilot-api-production.up.railway.app"
 PAGES_ORIGIN = "https://livedata-control.pages.dev"
 
-# Route is added by the operator AFTER deploy (specific, not wildcard yet):
-# [[routes]]
-# pattern = "mae-studio.livedata.cl/*"
-# zone_name = "livedata.cl"
+[[routes]]
+pattern = "mae-studio.livedata.cl/*"
+zone_name = "livedata.cl"
